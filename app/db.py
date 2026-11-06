@@ -35,6 +35,10 @@ def get_session_factory() -> sessionmaker:
     return _session_factory
 
 
+def get_engine():
+    return _get_engine()
+
+
 def get_db() -> Generator[Session, None, None]:
     db = get_session_factory()()
     try:
