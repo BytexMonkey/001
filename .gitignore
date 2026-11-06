@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+.idea/
+.DS_Store
+.pytest_cache/
+data/*.db
+data/chroma/
+data/checkpoints/
+.mysql-data*/
+work/
+outputs/
