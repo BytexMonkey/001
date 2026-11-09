@@ -25,7 +25,7 @@ def _server_env() -> dict[str, str]:
 
 
 async def call_mcp_tool(module: str, tool_name: str, arguments: dict) -> dict:
-    """启动指定 MCP 服务子进程并调用工具，返回 JSON 结果。"""
+    """async 异步不需要等响应返回 启动指定 MCP 服务子进程并调用工具，返回 JSON 结果。"""
     params = StdioServerParameters(
         command=sys.executable,
         args=["-m", f"app.mcp_servers.{module}"],
