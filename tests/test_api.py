@@ -1,6 +1,7 @@
 import uuid
 
 import pytest
+import pymysql
 from fastapi.testclient import TestClient
 
 from app.api.main import app
@@ -9,8 +10,6 @@ from app.config import get_settings
 
 @pytest.fixture(scope="session")
 def db_ready():
-    import pymysql
-
     settings = get_settings()
     try:
         conn = pymysql.connect(

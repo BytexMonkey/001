@@ -2,6 +2,7 @@ import uuid
 from decimal import Decimal
 
 import pytest
+import pymysql
 from sqlalchemy import select
 
 from app.config import get_settings
@@ -17,8 +18,6 @@ from app.mcp_servers.order_server import (
 
 @pytest.fixture(scope="session")
 def db_ready():
-    import pymysql
-
     settings = get_settings()
     try:
         conn = pymysql.connect(
