@@ -105,3 +105,4 @@ def health():
         embedding_model=settings.embedding_model,
         time=datetime.now(),
     )
+
