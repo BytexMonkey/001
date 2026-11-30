@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+cryptography
+matplotlib
+httpx
+pandas
+tenacity
+python-dotenv
+pydantic
