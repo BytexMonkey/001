@@ -1,8 +1,0 @@
-.venv
-.venv*
-__pycache__
-*.pyc
-.idea
-.git
-data
-.DS_Store
